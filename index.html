@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desi Pahlwan Malish</title>
+<meta name="description" content="Desi Pahlwan Malish — traditional full body malish, feet to head, with 50+ Ayurvedic herbs. Home service DMV +$40. By appointment only: 571-619-2214.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;
+  --bg:#030303;--bg2:#0e0d0c;--bg3:#191616;--smoke:#25201f;
+  --ink:#efefef;--body:#c8c8c8;--meta:#9a9896;--line:#2e2e2e;--line2:#4a4a4a;
+  --acc:#ff5f00;--glow:#c96520;
+  --disp:"Barlow Condensed","Oswald","Arial Narrow",sans-serif;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --hin:"Tiro Devanagari Hindi","Noto Sans Devanagari",serif;
+  --gut:clamp(20px,8vw,152px);}
+*{box-sizing:border-box;min-width:0}
+html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--body);font:17px/1.6 var(--sans);overflow-x:clip}
+a{color:inherit}
+img{max-width:100%;display:block}
+#embers{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+#wrestlers-bg{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;overflow:hidden}
+#wrestlers-bg svg{position:absolute;bottom:0;width:100%;height:auto;opacity:.045}
+main,footer{position:relative;z-index:1}
+
+/* header */
+.hd{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;gap:28px;height:84px;padding:0 clamp(16px,3.4vw,64px);background:rgba(10,10,10,.86);backdrop-filter:blur(10px);border-bottom:1px solid #1a1a1a}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
+.mark{width:42px;height:42px;border:1.5px solid var(--acc);border-radius:50%;display:grid;place-items:center;font:700 17px/1 var(--disp);color:var(--ink);font-style:italic;letter-spacing:.02em}
+.logo b{display:block;font:700 18px/1 var(--disp);color:var(--ink);letter-spacing:.14em}
+.logo small{display:block;font:500 10px/1.4 var(--sans);color:var(--meta);letter-spacing:.24em;margin-top:4px}
+.logo .company-full{display:none;font:500 10px/1.4 var(--sans);color:var(--acc);letter-spacing:.18em;margin-top:2px;text-transform:uppercase}
+.nav{display:flex;gap:clamp(10px,1.4vw,24px);margin-left:auto}
+.nav a{font:500 11px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;text-decoration:none;color:var(--meta);padding:10px 0;border-bottom:1px solid transparent;transition:color .3s,border-color .3s}
+.nav a:hover,.nav a.on{color:var(--ink);border-color:var(--acc)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:44px;padding:0 22px;border:1px solid var(--line2);background:transparent;color:var(--ink);font:700 13px/1 var(--disp);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:border-color .3s,background .3s,color .3s;white-space:nowrap}
+.btn:hover{border-color:var(--acc)}
+.btn i{font-style:normal;color:var(--acc);font-size:16px}
+.btn.solid{background:var(--acc);border-color:var(--acc);color:#0a0a0a}
+.btn.solid i{color:#0a0a0a}
+.btn.solid:hover{background:#ff7a2a}
+.btn:focus-visible,.nav a:focus-visible,.menu:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.menu{display:none;margin-left:auto;width:44px;height:44px;background:none;border:1px solid var(--line2);color:var(--ink);cursor:pointer}
+.menu span,.menu span::before,.menu span::after{display:block;width:18px;height:1.5px;background:currentColor;margin:auto;position:relative;content:""}
+.menu span::before{position:absolute;top:-6px}.menu span::after{position:absolute;top:6px}
+
+/* rail */
+.rail{position:fixed;left:clamp(16px,3.4vw,64px);top:50%;transform:translateY(-50%);width:1px;height:320px;background:#262626;z-index:5}
+.rail i{display:block;width:1px;height:0;background:var(--acc);transition:height .2s linear}
+
+/* rounds */
+.round{position:relative;min-height:100vh;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;gap:clamp(28px,5vw,80px);padding:120px var(--gut) 90px}
+.round.alt{background:linear-gradient(180deg,transparent,rgba(25,22,22,.55) 30%,rgba(25,22,22,.55) 70%,transparent)}
+.eyebrow{display:flex;align-items:center;gap:12px;font:500 12px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--meta);margin:0 0 28px}
+.eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--acc);flex:none}
+h1,h2{font-family:var(--disp);font-weight:700;text-transform:uppercase;line-height:.92;letter-spacing:.005em;margin:0;color:var(--ink);background:linear-gradient(180deg,#f7f7f7 30%,#c4c4c4);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-wrap:balance}
+h1{font-size:clamp(60px,9.2vw,150px)}
+h2{font-size:clamp(40px,8.4vw,128px);overflow-wrap:anywhere}
+h3{overflow-wrap:anywhere;font:700 22px/1.1 var(--disp);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin:0 0 8px}
+.sub{font:600 clamp(20px,2.2vw,28px)/1.1 var(--disp);letter-spacing:.2em;text-transform:uppercase;color:var(--ink);margin:18px 0 0}
+.hin{font:400 clamp(19px,1.9vw,24px)/1.5 var(--hin);color:var(--acc);margin:16px 0 0}
+.lead{max-width:560px;margin:22px 0 0;font-size:18px;line-height:1.6}
+.label{font:600 12px/1.4 var(--disp);letter-spacing:.34em;text-transform:uppercase;color:var(--acc);margin:22px 0 0}
+.acts{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;padding:0;list-style:none}
+.chips li{border:1px solid var(--line2);padding:8px 13px;font:500 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--body)}
+
+/* image placeholders */
+.ph{position:relative;margin:0;overflow:hidden;background:
+  radial-gradient(120% 80% at 70% 20%,rgba(201,101,32,.20),transparent 60%),
+  repeating-linear-gradient(135deg,#121110 0 14px,#0d0c0b 14px 28px);
+  border:1px dashed #3d3633;display:grid;place-items:center;text-align:center}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph-tag{padding:20px;max-width:300px}
+.ph-tag b{display:block;font:700 13px/1 var(--disp);letter-spacing:.3em;color:var(--acc)}
+.ph-tag span{display:block;margin-top:10px;font-size:14px;line-height:1.45;color:var(--meta)}
+.ph-tag em{display:block;margin-top:8px;font:500 11px/1 var(--sans);font-style:normal;letter-spacing:.18em;color:#6b6866}
+.tall{aspect-ratio:4/5;width:100%;max-height:78vh}
+.wide{aspect-ratio:16/10;width:100%}
+
+/* hero */
+.hero{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr)}
+.badge{position:absolute;right:-14px;top:-14px;width:118px;height:118px;border-radius:50%;background:#0a0a0a;border:1px solid var(--acc);display:grid;place-items:center;text-align:center;font:700 13px/1.15 var(--disp);letter-spacing:.18em;color:var(--ink);z-index:2}
+.badge small{display:block;color:var(--acc);font-size:11px}
+.photo-wrap{position:relative}
+.scroll-cue{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:12px;font:700 13px/1 var(--disp);letter-spacing:.4em;color:var(--ink);text-decoration:none}
+.mouse{width:24px;height:38px;border:1.5px solid var(--ink);border-radius:12px;position:relative}
+.mouse::after{content:"";position:absolute;left:50%;top:7px;width:2px;height:7px;margin-left:-1px;background:var(--acc);border-radius:2px;animation:wheel 1.8s infinite}
+@keyframes wheel{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(10px)}}
+
+/* grids */
+.full{grid-template-columns:minmax(0,1fr)}
+.grid6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line);margin-top:44px}
+.grid6>div{padding:28px 26px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(14,13,12,.7)}
+.ic{width:44px;height:44px;border:1px solid var(--acc);border-radius:50%;display:grid;place-items:center;margin-bottom:18px;color:var(--acc)}
+.ic svg{width:22px;height:22px}
+.grid6 p,.card p{margin:0;font-size:15.5px;color:var(--meta)}
+.list{list-style:none;padding:0;margin:34px 0 0;counter-reset:t;max-width:620px}
+.list li{counter-increment:t;display:grid;grid-template-columns:52px minmax(0,1fr);align-items:baseline;padding:15px 0;border-bottom:1px solid var(--line);font:600 clamp(19px,1.8vw,23px)/1.2 var(--disp);letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+.list li::before{content:counter(t,decimal-leading-zero);font:500 12px/1 var(--sans);letter-spacing:.2em;color:var(--acc)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:44px}
+.card{border:1px solid var(--line);background:rgba(14,13,12,.85);display:flex;flex-direction:column}
+.card .ph{border:0;border-bottom:1px dashed #3d3633}
+.card .in{padding:26px}
+.card .k{font:600 12px/1 var(--disp);letter-spacing:.3em;color:var(--acc);text-transform:uppercase;display:block;margin-bottom:12px}
+.quote{margin:30px 0 0;padding:22px 26px;border-left:2px solid var(--acc);background:rgba(14,13,12,.8);font:600 clamp(20px,2vw,26px)/1.25 var(--disp);letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+.quote span{color:var(--acc)}
+.why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:44px;border-top:1px solid var(--line)}
+.why>div{padding:28px 22px 28px 0;border-bottom:1px solid var(--line)}
+.why>div+div{padding-left:22px;border-left:1px solid var(--line)}
+.trust{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:28px;padding:0;list-style:none}
+.trust li{font:600 14px/1 var(--disp);letter-spacing:.24em;text-transform:uppercase;color:var(--body);display:flex;gap:10px;align-items:center}
+.trust li::before{content:"";width:6px;height:6px;background:var(--acc);border-radius:50%}
+
+/* pricing */
+.prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:44px}
+.price{border:1px solid var(--line);background:rgba(14,13,12,.85);padding:32px 28px;position:relative}
+.price.hot{border-color:var(--acc)}
+.price .tag{position:absolute;top:-1px;right:-1px;background:var(--acc);color:#0a0a0a;font:700 11px/1 var(--disp);letter-spacing:.24em;padding:8px 12px;text-transform:uppercase}
+.price .min{font:600 14px/1 var(--disp);letter-spacing:.3em;color:var(--meta);text-transform:uppercase}
+.price .amt{font:700 clamp(64px,7vw,96px)/1 var(--disp);color:var(--ink);margin:14px 0 6px;white-space:nowrap}
+.price .amt sup{font-size:.4em;vertical-align:.95em;margin-right:2px;color:var(--acc)}
+.price p{margin:0;font-size:15px;color:var(--meta)}
+.addons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:22px}
+.addon{border:1px solid var(--line);background:rgba(14,13,12,.85);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.addon .in{padding:28px}
+.addon .ph{border:0;border-left:1px dashed #3d3633;min-height:240px}
+.plus{font:700 44px/1 var(--disp);color:var(--acc);margin:6px 0 10px;white-space:nowrap}
+.mini{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;padding:0;list-style:none}
+.mini li{border:1px solid var(--line2);padding:7px 11px;font:500 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase}
+.note{margin-top:18px;font-size:14px;color:var(--meta)}
+.payment{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.pay-chip{border:1px solid var(--line2);padding:9px 16px;font:700 12px/1 var(--disp);letter-spacing:.24em;text-transform:uppercase;color:var(--body);display:flex;align-items:center;gap:8px}
+.pay-chip::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--acc);flex:none}
+
+/* herbs section */
+.herbs-box{margin-top:40px;border:1px solid var(--line);background:rgba(14,13,12,.7);padding:30px}
+.herbs-title{font:700 14px/1 var(--disp);letter-spacing:.34em;text-transform:uppercase;color:var(--acc);margin:0 0 20px}
+.herbs-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.herb{padding:9px 11px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:3px}
+.herb-num{font:600 10px/1 var(--sans);color:var(--acc);letter-spacing:.18em}
+.herb-name{font:600 12px/1.3 var(--disp);letter-spacing:.1em;text-transform:uppercase;color:var(--ink);font-size:11px}
+.herb-latin{font:400 10px/1.2 var(--sans);color:var(--meta);font-style:italic}
+
+/* copper ghee treatment */
+.special-card{border:1px solid var(--acc);background:rgba(255,95,0,.05);padding:36px;margin-top:40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.55fr);gap:40px;align-items:center}
+.special-card .ph{border:0;aspect-ratio:4/3;min-height:220px}
+
+/* book */
+.book{text-align:left}
+.phone{display:block;font:700 clamp(50px,6vw,104px)/.95 var(--disp);color:var(--ink);text-decoration:none;letter-spacing:.01em;margin-top:18px;white-space:nowrap}
+.phone:hover{color:var(--acc)}
+.stamp{display:inline-block;margin-top:18px;border:1px solid var(--acc);color:var(--acc);font:700 14px/1 var(--disp);letter-spacing:.34em;padding:12px 16px;text-transform:uppercase}
+
+/* booking form */
+.book-form{margin-top:48px;border:1px solid var(--line);background:rgba(14,13,12,.9);padding:36px}
+.form-title{font:700 20px/1 var(--disp);letter-spacing:.18em;text-transform:uppercase;color:var(--ink);margin:0 0 24px}
+.form-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-bottom:18px}
+.form-row.single{grid-template-columns:minmax(0,1fr)}
+.fg{display:flex;flex-direction:column;gap:6px}
+.fg label{font:600 11px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--meta)}
+.fg input,.fg select,.fg textarea{background:#0a0a0a;border:1px solid var(--line2);color:var(--ink);font:400 15px/1.4 var(--sans);padding:12px 14px;outline:none;transition:border-color .2s;width:100%;appearance:none;-webkit-appearance:none}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--acc)}
+.fg textarea{resize:vertical;min-height:90px}
+.fg select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23ff5f00' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px}
+.booked-slots{margin:4px 0 0;font:400 12px/1.5 var(--sans);color:var(--acc)}
+.form-msg{margin-top:16px;padding:14px 18px;font:600 14px/1.4 var(--sans);letter-spacing:.06em;display:none}
+.form-msg.ok{display:block;border:1px solid var(--acc);background:rgba(255,95,0,.08);color:var(--acc)}
+.form-msg.err{display:block;border:1px solid #c0392b;background:rgba(192,57,43,.08);color:#e74c3c}
+
+/* gallery */
+.gal{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:40px;padding-bottom:12px;scrollbar-width:thin;scrollbar-color:#3d3633 transparent}
+.gal .ph{flex:0 0 clamp(240px,28vw,360px);aspect-ratio:4/5;scroll-snap-align:start}
+.galnav{display:flex;gap:10px;margin-top:18px}
+.galnav .btn{padding:0 16px}
+
+/* footer */
+footer{border-top:1px solid #1a1a1a;background:#0f0f0f;padding:46px clamp(16px,3.4vw,64px) 110px}
+.fwrap{display:flex;flex-wrap:wrap;gap:24px 40px;justify-content:space-between;align-items:flex-start}
+.fnav{display:flex;flex-wrap:wrap;gap:14px 28px}
+.fnav a{font:500 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--meta)}
+.fnav a:hover{color:var(--ink)}
+.legal{margin-top:30px;font-size:13px;color:#6b6866;letter-spacing:.04em}
+.fsig{font:600 22px/1.2 var(--disp);letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
+.fsig span{color:var(--acc)}
+
+/* mobile call bar */
+.callbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(10,10,10,.94);border-top:1px solid #1a1a1a;gap:10px}
+.callbar .btn{flex:1}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.16,1,.3,1),transform .9s cubic-bezier(.16,1,.3,1)}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:1180px){.nav{display:none}.menu{display:block}.hd .btn{display:none}
+  .nav.open{display:flex;position:fixed;top:84px;left:0;right:0;flex-direction:column;gap:0;background:#0a0a0a;border-bottom:1px solid #1a1a1a;padding:8px 24px 20px}
+  .nav.open a{padding:16px 0;border-bottom:1px solid #1a1a1a;font-size:12px}}
+@media (max-width:900px){
+  .round,.hero{grid-template-columns:minmax(0,1fr);min-height:auto;padding:110px 22px 70px}
+  .rail{display:none}
+  .round .photo-wrap,.round>.ph{order:2}
+  .tall{aspect-ratio:4/4.4;max-height:none}
+  .grid6{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cards,.prices,.addons{grid-template-columns:minmax(0,1fr)}
+  .why{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .why>div:nth-child(3){padding-left:0;border-left:0}
+  .scroll-cue{display:none}
+  .callbar{display:flex}
+  .badge{right:10px;top:10px;width:96px;height:96px;font-size:11px}
+  .special-card{grid-template-columns:minmax(0,1fr)}
+  .herbs-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .form-row{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){
+  .grid6,.why{grid-template-columns:minmax(0,1fr)}
+  .why>div,.why>div+div{padding:22px 0;border-left:0}
+  .addon{grid-template-columns:minmax(0,1fr)}
+  .addon .ph{border-left:0;border-top:1px dashed #3d3633}
+  .logo small{display:none}
+  .phone{font-size:clamp(40px,13vw,80px)}
+  h1{font-size:clamp(48px,17vw,90px)}h2{font-size:clamp(36px,10.5vw,60px)}
+  body{font-size:16px}
+  .herbs-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.mouse::after{animation:none}}
+
+/* ---- SCROLL FIGHT ARENA ---- */
+#fight-arena{
+  position:fixed;bottom:0;left:0;right:0;
+  height:clamp(180px,28vw,340px);
+  pointer-events:none;z-index:2;
+  overflow:hidden;
+}
+.fighter{
+  position:absolute;bottom:0;
+  width:clamp(160px,24vw,300px);
+  will-change:transform;
+  transition:transform .05s linear;
+}
+.fighter img{
+  height:auto;display:block;
+  filter:contrast(1.08) brightness(.9);
+}
+#f-left{
+  left:0;
+  transform-origin:bottom left;
+}
+#f-right{
+  right:0;left:auto;
+  transform-origin:bottom right;
+}
+/* clash spark */
+#clash-spark{
+  position:absolute;bottom:clamp(60px,10vw,130px);
+  left:50%;transform:translateX(-50%);
+  width:clamp(40px,6vw,80px);height:clamp(40px,6vw,80px);
+  pointer-events:none;opacity:0;transition:opacity .15s;
+}
+#clash-spark.on{opacity:1}
+#clash-spark svg{width:100%;height:100%}
+/* hide on very small screens in landscape to avoid blocking content */
+@media (max-height:420px) and (orientation:landscape){#fight-arena{display:none}}
+@media (prefers-reduced-motion:reduce){
+  .fighter{transition:none}
+  #fight-arena{display:none}
+}
+</style>
+</head>
+<body>
+<canvas id="embers" aria-hidden="true"></canvas>
+
+<!-- Desi Wrestlers 3D silhouette background -->
+<div id="wrestlers-bg" aria-hidden="true">
+<svg viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="glow3d"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="wg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ff5f00"/><stop offset="100%" stop-color="#c96520"/></linearGradient>
+    <radialGradient id="floor" cx="50%" cy="100%" r="60%"><stop offset="0%" stop-color="#ff5f00" stop-opacity=".18"/><stop offset="100%" stop-color="#030303" stop-opacity="0"/></radialGradient>
+  </defs>
+  <!-- Floor glow -->
+  <ellipse cx="720" cy="520" rx="800" ry="60" fill="url(#floor)"/>
+  <!-- Wrestler 1 — pehlwan in kushti pose (left) -->
+  <g fill="url(#wg)" filter="url(#glow3d)" transform="translate(220,60) scale(.85)">
+    <!-- head -->
+    <ellipse cx="80" cy="40" rx="28" ry="32"/>
+    <!-- neck -->
+    <rect x="72" y="68" width="16" height="18" rx="4"/>
+    <!-- torso - broad pahlwan -->
+    <path d="M32 86 Q80 76 128 86 L140 200 Q80 210 20 200 Z"/>
+    <!-- left arm - raised grappling -->
+    <path d="M32 92 Q-10 110 -20 160 Q-10 170 0 165 Q12 125 44 108 Z"/>
+    <ellipse cx="-14" cy="168" rx="14" ry="12" transform="rotate(-20,-14,168)"/>
+    <!-- right arm - grappling hold -->
+    <path d="M128 92 Q175 100 190 150 Q180 165 168 158 Q158 118 120 108 Z"/>
+    <ellipse cx="180" cy="162" rx="14" ry="12" transform="rotate(15,180,162)"/>
+    <!-- legs - wide stance, lunging -->
+    <path d="M44 198 Q30 300 10 380 Q28 388 44 382 Q62 308 72 210 Z"/>
+    <path d="M116 198 Q130 290 160 360 Q144 372 128 366 Q102 300 88 208 Z"/>
+    <!-- feet -->
+    <ellipse cx="26" cy="384" rx="22" ry="12"/>
+    <ellipse cx="144" cy="368" rx="22" ry="12" transform="rotate(-15,144,368)"/>
+    <!-- dhoti waistband -->
+    <rect x="30" y="196" width="100" height="14" rx="4"/>
+  </g>
+  <!-- Wrestler 2 — opponent (right), mirrored and leaning forward -->
+  <g fill="url(#wg)" filter="url(#glow3d)" transform="translate(1000,40) scale(.85) scale(-1,1) translate(-160,0)">
+    <ellipse cx="80" cy="40" rx="28" ry="32"/>
+    <rect x="72" y="68" width="16" height="18" rx="4"/>
+    <path d="M32 86 Q80 76 128 86 L140 200 Q80 210 20 200 Z"/>
+    <path d="M32 92 Q-10 110 -20 160 Q-10 170 0 165 Q12 125 44 108 Z"/>
+    <ellipse cx="-14" cy="168" rx="14" ry="12" transform="rotate(-20,-14,168)"/>
+    <path d="M128 92 Q175 100 190 150 Q180 165 168 158 Q158 118 120 108 Z"/>
+    <ellipse cx="180" cy="162" rx="14" ry="12" transform="rotate(15,180,162)"/>
+    <path d="M44 198 Q30 300 10 380 Q28 388 44 382 Q62 308 72 210 Z"/>
+    <path d="M116 198 Q130 290 160 360 Q144 372 128 366 Q102 300 88 208 Z"/>
+    <ellipse cx="26" cy="384" rx="22" ry="12"/>
+    <ellipse cx="144" cy="368" rx="22" ry="12" transform="rotate(-15,144,368)"/>
+    <rect x="30" y="196" width="100" height="14" rx="4"/>
+  </g>
+  <!-- Center akhara symbol — circle of mud/earth -->
+  <circle cx="720" cy="440" r="140" fill="none" stroke="url(#wg)" stroke-width="1.5" stroke-dasharray="8 6" opacity=".3"/>
+  <circle cx="720" cy="440" r="80" fill="none" stroke="url(#wg)" stroke-width=".8" opacity=".2"/>
+  <!-- Devanagari-style decorative top line -->
+  <line x1="0" y1="2" x2="1440" y2="2" stroke="url(#wg)" stroke-width="1.5" opacity=".4"/>
+</svg>
+</div>
+
+<header class="hd">
+  <a class="logo" href="#overview" aria-label="Desi Pahlwan Malish — home">
+    <span class="mark">DP</span>
+    <span><b>DESI PAHLWAN</b><small>MALISH (MASSAGE)</small></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="#overview">Overview</a>
+    <a href="#benefits">Benefits</a>
+    <a href="#treatments">Treatments</a>
+    <a href="#athletes">Athletes</a>
+    <a href="#oils">Our oils</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#book">Book</a>
+  </nav>
+  <a class="btn" href="tel:+15716192214"><i>+</i> 571-619-2214</a>
+  <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+</header>
+
+<div class="rail" aria-hidden="true"><i id="railFill"></i></div>
+
+<main>
+<!-- ROUND 00 — HERO -->
+<section class="round hero" id="overview" data-r>
+  <div>
+    <p class="eyebrow">Round 00 — Overview</p>
+    <h1>Desi<br>Pahlwan</h1>
+    <p class="sub">Full body malish</p>
+    <p class="hin" lang="hi">दर्द मिटेगा, ताकत बढ़ेगी, जीवन संवरी</p>
+    <p class="lead">Traditional full body malish — feet to head — with homemade Ayurvedic oil crafted from 50+ hand-picked herbs. Pure desi care for strength, pain relief and deep recovery.</p>
+    <p class="label">Feet to head · 50+ herbs · Olympian trusted</p>
+    <div class="acts">
+      <a class="btn solid" href="#book"><i>+</i> Book now</a>
+      <a class="btn" href="#pricing"><i>+</i> See pricing</a>
+    </div>
+  </div>
+  <div class="photo-wrap">
+    <figure class="ph tall" data-slot="hero">
+      <img src="img-ayurveda-1.png" alt="Ayurvedic full body malish — traditional therapist at work">
+    </figure>
+    <div class="badge">DESI<br>TREATMENT<small>PURE CARE</small></div>
+  </div>
+  <a class="scroll-cue" href="#benefits">SCROLL TO ENTER<span class="mouse"></span></a>
+</section>
+
+<!-- ROUND 01 — BENEFITS -->
+<section class="round full alt" id="benefits" data-r>
+  <div>
+    <p class="eyebrow rv">Round 01 — Benefits</p>
+    <h2 class="rv">Desi touch.<br>Deep relief.</h2>
+    <p class="lead rv">Feel the power of tradition — from your feet to your head, every inch worked by trained hands.</p>
+    <div class="grid6 rv" id="benefitGrid"></div>
+  </div>
+</section>
+
+<!-- ROUND 02 — TREATMENTS -->
+<section class="round" id="treatments" data-r>
+  <div>
+    <p class="eyebrow rv">Round 02 — Treatments</p>
+    <h2 class="rv">What we<br>treat.</h2>
+    <ol class="list rv" id="treatList"></ol>
+  </div>
+  <figure class="ph tall rv" data-slot="treatments">
+    <img src="img-gym-therapy.png" alt="Deep massage therapy in cinematic gym setting">
+  </figure>
+</section>
+
+<!-- ROUND 03 — ATHLETES -->
+<section class="round full alt" id="athletes" data-r>
+  <div>
+    <p class="eyebrow rv">Round 03 — Trusted by athletes</p>
+    <h2 class="rv">Worked with<br>professional athletes.</h2>
+    <p class="lead rv">Traditional techniques trusted at the highest level of competitive sport.</p>
+    <div class="cards">
+      <article class="card rv">
+        <figure class="ph wide" data-slot="wrestling">
+          <img src="img-wrestling.png" alt="Working with the Indian wrestling team">
+        </figure>
+        <div class="in"><span class="k">Indian wrestling team</span><h3>Therapist with the Indian wrestling team</h3><p>Desi pahlwan technique — trusted at the highest level of the sport.</p></div>
+      </article>
+      <article class="card rv">
+        <figure class="ph wide" data-slot="raptors">
+          <img src="img-raptors.png" alt="Working with Raptors athletes">
+        </figure>
+        <div class="in"><span class="k">Toronto Raptors</span><h3>Worked with Raptors athletes as a therapist</h3><p>Strength, recovery and relief for professional athletes.</p></div>
+      </article>
+    </div>
+    <p class="quote rv">"I worked as a therapist with Indian wrestling Olympian <span>Sushil Kumar</span> — 2× Olympic medalist, 2× World Champion."</p>
+  </div>
+</section>
+
+<!-- ROUND 04 — WHY -->
+<section class="round full" id="why" data-r>
+  <div>
+    <p class="eyebrow rv">Round 04 — Why choose us</p>
+    <h2 class="rv">Why Desi<br>Pahlwan malish?</h2>
+    <div class="why rv" id="whyGrid"></div>
+    <ul class="trust rv">
+      <li>Feet to head — full body</li>
+      <li>Experienced &amp; professional</li>
+      <li>Hygienic &amp; clean</li>
+      <li>Trusted by Olympians</li>
+      <li>Home or studio</li>
+      <li>Cash · Card · Zelle</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ROUND 05 — OILS -->
+<section class="round full alt" id="oils" data-r>
+  <div>
+    <p class="eyebrow rv">Round 05 — Our oils</p>
+    <h2 class="rv" style="font-size:clamp(38px,7vw,110px)">Homemade<br>Desi oil.</h2>
+    <p class="lead rv">We make our own massage oil by hand — a secret blend of <strong style="color:var(--ink)">50+ Ayurvedic herbs (jadi-bootiyan)</strong>. No synthetics. No shortcuts. Pure tradition in every drop.</p>
+
+    <!-- Copper plate / desi ghee treatment -->
+    <div class="special-card rv" style="margin-top:48px">
+      <div>
+        <span class="label" style="margin:0 0 16px;display:block">Special treatment</span>
+        <h3 style="font-size:clamp(28px,3.5vw,46px);margin-bottom:14px">Desi Ghee Copper Plate Malish</h3>
+        <p style="color:var(--meta);margin:0 0 14px">We massage with pure <strong style="color:var(--ink)">desi cow ghee</strong> on a traditional copper plate placed on the body. As the heat works through, the copper plate turns dark — drawing out toxins from deep within. Clinically known to help reduce sugar levels and improve circulation.</p>
+        <ul style="margin:0;padding:0 0 0 0;list-style:none;display:flex;flex-direction:column;gap:8px">
+          <li style="font:600 13px/1 var(--disp);letter-spacing:.18em;text-transform:uppercase;color:var(--acc);display:flex;gap:10px;align-items:center"><span style="width:6px;height:6px;background:var(--acc);border-radius:50%;display:block;flex:none"></span>Removes toxins — plate turns black</li>
+          <li style="font:600 13px/1 var(--disp);letter-spacing:.18em;text-transform:uppercase;color:var(--acc);display:flex;gap:10px;align-items:center"><span style="width:6px;height:6px;background:var(--acc);border-radius:50%;display:block;flex:none"></span>Helps reduce blood sugar levels</li>
+          <li style="font:600 13px/1 var(--disp);letter-spacing:.18em;text-transform:uppercase;color:var(--acc);display:flex;gap:10px;align-items:center"><span style="width:6px;height:6px;background:var(--acc);border-radius:50%;display:block;flex:none"></span>Pure cow desi ghee only</li>
+        </ul>
+        <div style="margin-top:24px;display:flex;align-items:baseline;gap:12px">
+          <span style="font:700 56px/1 var(--disp);color:var(--ink)"><sup style="font-size:.45em;color:var(--acc)">$</sup>45</span>
+          <span style="font:600 14px/1 var(--disp);letter-spacing:.2em;text-transform:uppercase;color:var(--meta)">per hour</span>
+        </div>
+      </div>
+      <figure class="ph" data-slot="copper-treatment" style="border:0;min-height:280px">
+        <img src="img-copper.webp" alt="Copper plate desi ghee treatment">
+      </figure>
+    </div>
+
+    <!-- 50 herbs grid -->
+    <div class="herbs-box rv">
+      <p class="herbs-title">50+ Jadi-Bootiyan (Herbs) in Our Oil</p>
+      <div class="herbs-grid" id="herbsGrid"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ROUND 06 — PRICING -->
+<section class="round full" id="pricing" data-r>
+  <div>
+    <p class="eyebrow rv">Round 06 — Pricing</p>
+    <h2 class="rv">Full body<br>malish.</h2>
+    <p class="lead rv">Complete body — feet to head. Pure desi oils. By appointment only.</p>
+    <div class="prices" style="grid-template-columns:minmax(0,1fr)">
+      <div class="price hot rv" style="max-width:520px">
+        <span class="tag">One Session — 100 Minutes</span>
+        <span class="min" style="margin-top:16px;display:block">Full body · Feet to head</span>
+        <div class="amt" style="font-size:clamp(72px,9vw,120px)"><sup>$</sup>119</div>
+        <p style="font-size:16px">The complete Desi Pahlwan malish — full body, feet to head, with 50+ Ayurvedic herbs. Pure tradition. Pure relief.</p>
+      </div>
+    </div>
+
+    <!-- Add-ons -->
+    <div class="addons" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+      <div class="addon rv">
+        <div class="in">
+          <span class="label" style="margin:0;display:block">Add-on</span>
+          <h3 style="margin-top:12px;font-size:30px">Cupping Therapy</h3>
+          <p style="margin:0;color:var(--meta)">Desi mix therapy for deep detox</p>
+          <div class="plus">+$20</div>
+          <ul class="mini"><li>Deep detox</li><li>Pain relief</li><li>Better circulation</li></ul>
+        </div>
+        <figure class="ph" data-slot="cupping" style="border:0">
+          <img src="img-cupping-1.jpg" alt="Cupping therapy — glass cups on the back">
+        </figure>
+      </div>
+      <div class="addon rv">
+        <div class="in">
+          <span class="label" style="margin:0;display:block">Premium add-on</span>
+          <h3 style="margin-top:12px;font-size:30px">Desi Ghee Malish</h3>
+          <p style="margin:0;color:var(--meta)">Pure cow desi ghee massage — ancient pahlwan tradition</p>
+          <div class="plus">+$30</div>
+          <ul class="mini"><li>Nourishes skin</li><li>Joint relief</li><li>Deep warmth</li><li>Pahlwan ritual</li></ul>
+        </div>
+        <figure class="ph" data-slot="ghee" style="border:0">
+          <img src="img-ghee.jpg" alt="Pure desi cow ghee for traditional malish">
+        </figure>
+      </div>
+    </div>
+
+    <!-- Home service -->
+    <div class="price rv" style="margin-top:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center">
+      <div>
+        <span class="min">Home service</span>
+        <div class="amt" style="font-size:clamp(56px,6vw,80px)"><sup>+$</sup>40</div>
+        <p>We come to you — anywhere in the DMV. Comfort of your home, care like ours.</p>
+      </div>
+      <div>
+        <span class="label" style="margin:0 0 14px;display:block">We accept</span>
+        <div class="payment">
+          <span class="pay-chip">Cash</span>
+          <span class="pay-chip">Card</span>
+          <span class="pay-chip">Zelle</span>
+        </div>
+      </div>
+    </div>
+
+    <p class="note rv">By appointments only. Call or text to reserve your slot: 571-619-2214.</p>
+  </div>
+</section>
+
+<!-- ROUND 07 — BOOK -->
+<section class="round" id="book" data-r>
+  <div class="book">
+    <p class="eyebrow rv">Round 07 — Book your appointment</p>
+    <h2 class="rv">Feel the difference<br>in one session.</h2>
+    <p class="hin rv" lang="hi">फर्क महसूस करें, सिर्फ एक सैशन में!</p>
+    <a class="phone rv" href="tel:+15716192214">571-619-2214</a>
+    <span class="stamp rv">By appointments only</span>
+    <div class="acts rv" style="margin-top:22px">
+      <a class="btn solid" href="tel:+15716192214"><i>+</i> Call now</a>
+      <a class="btn" href="sms:+15716192214"><i>+</i> Send a text</a>
+    </div>
+    <div class="cards" style="margin-top:40px">
+      <div class="card rv"><div class="in"><span class="k">Home service</span><h3>We come to you</h3><p>Anywhere in the DMV. +$40 for home service. Cash, Card or Zelle accepted.</p></div></div>
+      <div class="card rv"><div class="in"><span class="k">Studio visits</span><h3>Visit our studio</h3><p>Comfortable, private &amp; clean. By appointments only.</p></div></div>
+    </div>
+
+    <!-- Booking form -->
+    <div class="book-form rv">
+      <p class="form-title">Request an appointment</p>
+      <form id="bookForm" novalidate>
+        <div class="form-row">
+          <div class="fg">
+            <label for="bf-name">Full name *</label>
+            <input type="text" id="bf-name" name="name" placeholder="Your name" required autocomplete="name">
+          </div>
+          <div class="fg">
+            <label for="bf-phone">Phone / WhatsApp *</label>
+            <input type="tel" id="bf-phone" name="phone" placeholder="+1 (___) ___-____" required autocomplete="tel">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="fg">
+            <label for="bf-date">Preferred date *</label>
+            <input type="date" id="bf-date" name="date" required>
+          </div>
+          <div class="fg">
+            <label for="bf-time">Preferred time *</label>
+            <input type="time" id="bf-time" name="time" required min="09:00" max="21:00">
+            <span class="booked-slots" id="bookedSlots" aria-live="polite"></span>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="fg">
+            <label for="bf-service">Service *</label>
+            <select id="bf-service" name="service" required>
+              <option value="">— choose —</option>
+              <option>100 min full session — $119</option>
+              <option>Desi ghee copper plate — $45/hr</option>
+            </select>
+          </div>
+          <div class="fg">
+            <label for="bf-addon">Add-ons</label>
+            <select id="bf-addon" name="addon">
+              <option value="">None</option>
+              <option>Cupping therapy +$20</option>
+              <option>Desi ghee malish +$30</option>
+              <option>Cupping + Desi ghee +$50</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="fg">
+            <label for="bf-loc">Location</label>
+            <select id="bf-loc" name="location">
+              <option>Studio visit</option>
+              <option>Home visit (+$40 — DMV area)</option>
+            </select>
+          </div>
+          <div class="fg">
+            <label for="bf-pay">Payment method</label>
+            <select id="bf-pay" name="payment">
+              <option>Cash</option>
+              <option>Card</option>
+              <option>Zelle</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row single">
+          <div class="fg">
+            <label for="bf-note">Notes / address (if home visit)</label>
+            <textarea id="bf-note" name="notes" placeholder="Any pain areas, allergies, or your address for home visit…"></textarea>
+          </div>
+        </div>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:6px">
+          <button type="submit" class="btn solid">Request booking <i style="font-style:normal">→</i></button>
+          <span style="font:400 13px/1.4 var(--sans);color:var(--meta)">We confirm via call or text within a few hours.</span>
+        </div>
+        <div class="form-msg" id="formMsg" role="alert"></div>
+      </form>
+    </div>
+  </div>
+  <figure class="ph tall rv" data-slot="therapist">
+    <img src="img-coaching.png" alt="Team coaching and athlete therapy session">
+  </figure>
+</section>
+
+<!-- GALLERY -->
+<section class="round full alt" id="gallery" style="min-height:auto">
+  <div>
+    <p class="eyebrow rv">Inside the akhara</p>
+    <h2 class="rv" style="font-size:clamp(44px,6vw,88px)">Strong body.<br>Pain free life.</h2>
+    <div class="gal" id="gal" tabindex="0" aria-label="Photo gallery"></div>
+    <div class="galnav"><button class="btn" id="gPrev" aria-label="Previous photos">←</button><button class="btn" id="gNext" aria-label="Next photos">→</button></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="fwrap">
+    <div>
+      <p class="fsig">Your body. Your strength. <span>Our care.</span></p>
+      <ul class="trust" style="margin-top:18px"><li>100% Desi</li><li>100% Natural</li><li>Feet to head</li><li>Olympian trusted</li></ul>
+    </div>
+    <nav class="fnav" aria-label="Footer">
+      <a href="#benefits">Benefits</a>
+      <a href="#treatments">Treatments</a>
+      <a href="#oils">Our oils</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#book">Book</a>
+      <a href="tel:+15716192214">571-619-2214</a>
+    </nav>
+  </div>
+  <p class="legal">© <span id="yr">2026</span> Desi Pahlwan Malish · Traditional full body malish — feet to head · 50+ Ayurvedic herbs · Home service DMV</p>
+</footer>
+
+<div class="callbar" id="callbar"><a class="btn solid" href="tel:+15716192214"><i>+</i> Call 571-619-2214</a><a class="btn" href="sms:+15716192214">Text</a></div>
+
+<!-- SCROLL FIGHT ARENA -->
+<div id="fight-arena" aria-hidden="true">
+  <div class="fighter" id="f-left">
+    <canvas id="canvas-left"></canvas>
+  </div>
+  <div class="fighter" id="f-right">
+    <canvas id="canvas-right"></canvas>
+  </div>
+  <div id="clash-spark">
+    <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+      <g stroke="#ff5f00" stroke-width="2.5" stroke-linecap="round" fill="none">
+        <line x1="40" y1="40" x2="40" y2="10"/><line x1="40" y1="40" x2="40" y2="70"/>
+        <line x1="40" y1="40" x2="10" y2="40"/><line x1="40" y1="40" x2="70" y2="40"/>
+        <line x1="40" y1="40" x2="18" y2="18"/><line x1="40" y1="40" x2="62" y2="62"/>
+        <line x1="40" y1="40" x2="62" y2="18"/><line x1="40" y1="40" x2="18" y2="62"/>
+      </g>
+      <circle cx="40" cy="40" r="6" fill="#ff5f00" opacity=".8"/>
+    </svg>
+  </div>
+</div>
+
+<script>
+{
+const I={
+ leaf:'<path d="M12 21c0-6 0-9 6-14-7 0-10 3-11 7M12 21c0-4-1-7-6-9 0 5 2 8 6 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>',
+ calm:'<circle cx="12" cy="5" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 8v6m-6 5c2-2 4-3 6-3s4 1 6 3M7 11l5 2 5-2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>',
+ arm:'<path d="M5 18c0-6 2-11 6-12l2 3-3 2c3 0 6 1 8 4-2 3-7 4-13 3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>',
+ drop:'<path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11Z" fill="none" stroke="currentColor" stroke-width="1.6"/>',
+ lotus:'<path d="M12 18c-3-2-4-5-4-8 2 1 4 3 4 8Zm0 0c3-2 4-5 4-8-2 1-4 3-4 8Zm0 0c0-4-1-8 0-12 1 4 0 8 0 12ZM4 13c1 3 4 5 8 5s7-2 8-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>',
+ bolt:'<path d="M13 3 5 14h6l-1 7 8-11h-6l1-7Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>',
+ mortar:'<path d="M4 12h16a8 8 0 0 1-16 0Zm9-2 6-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>',
+ shield:'<path d="M12 3 5 6v6c0 4 3 7 7 9 4-2 7-5 7-9V6l-7-3Zm-3 9 2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>'
+};
+const ic=k=>`<span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${I[k]}</svg></span>`;
+
+const benefits=[
+ ['leaf','Relieves body pain','Pure Ayurvedic oils worked deep into tired muscles.'],
+ ['calm','Reduces stress','Calm your mind as the body lets go.'],
+ ['arm','Improves flexibility','Loosens stiff joints and tight muscles.'],
+ ['drop','Better blood circulation','Traditional strokes that get the blood moving.'],
+ ['lotus','Deep relaxation','Mind-body balance for a better you.'],
+ ['bolt','Increases strength & energy','Bring back your strength — the pahlwan way.']];
+document.getElementById('benefitGrid').innerHTML=benefits.map(b=>`<div>${ic(b[0])}<h3>${b[1]}</h3><p>${b[2]}</p></div>`).join('');
+
+const treats=[
+ 'Pain relief therapy — full body',
+ 'Blood sugar reduction (copper ghee malish)',
+ 'Lower back pain relief',
+ 'Shoulder & neck pain relief',
+ 'Muscle recovery & relaxation',
+ 'Deep tissue pressure therapy',
+ 'Stress relief & body relaxation',
+ 'Joint & muscle mobility improvement',
+ 'Cupping — deep detox & circulation',
+ 'Feet-to-head complete body care'];
+document.getElementById('treatList').innerHTML=treats.map(t=>`<li>${t.replace(/&/g,'&amp;')}</li>`).join('');
+
+const why=[
+ ['mortar','Homemade oil — 50+ herbs'],
+ ['arm','Traditional desi pahlwan technique'],
+ ['shield','Feet to head — complete care'],
+ ['lotus','Olympian-trusted. 100% natural.']];
+document.getElementById('whyGrid').innerHTML=why.map(w=>`<div>${ic(w[0])}<h3>${w[1].replace(/&/g,'&amp;')}</h3></div>`).join('');
+
+const herbs=[
+ [1,'Nirgundi','Vitex negundo'],
+ [2,'Rasna','Pluchea lanceolata'],
+ [3,'Ashwagandha','Withania somnifera'],
+ [4,'Bala','Sida cordifolia'],
+ [5,'Shatavari','Asparagus racemosus'],
+ [6,'Prasarini','Paederia foetida'],
+ [7,'Devadaru','Cedrus deodara'],
+ [8,'Shalaparni','Desmodium gangeticum'],
+ [9,'Prishniparni','Uraria picta'],
+ [10,'Gokshura','Tribulus terrestris'],
+ [11,'Bilva / Bael','Aegle marmelos'],
+ [12,'Shyonaka','Oroxylum indicum'],
+ [13,'Gambhari','Gmelina arborea'],
+ [14,'Patala','Stereospermum suaveolens'],
+ [15,'Punarnava','Boerhavia diffusa'],
+ [16,'Manjistha','Rubia cordifolia'],
+ [17,'Mulethi','Glycyrrhiza glabra'],
+ [18,'Sariva / Anantmool','Hemidesmus indicus'],
+ [19,'Haldi / Turmeric','Curcuma longa'],
+ [20,'Sonth / Dry ginger','Zingiber officinale'],
+ [21,'Daruhaldi','Berberis aristata'],
+ [22,'Nagarmotha','Cyperus rotundus'],
+ [23,'Bhringraj','Eclipta prostrata'],
+ [24,'Nagkesar','Mesua ferrea'],
+ [25,'Shallaki','Boswellia serrata'],
+ [26,'Amla','Phyllanthus emblica'],
+ [27,'Haritaki / Harad','Terminalia chebula'],
+ [28,'Bibhitaki / Baheda','Terminalia bellirica'],
+ [29,'Mudgaparni','Vigna trilobata'],
+ [30,'Mashaparni','Teramnus labialis'],
+ [31,'Gotu kola','Centella asiatica'],
+ [32,'Neem','Azadirachta indica'],
+ [33,'Calendula','Calendula officinalis'],
+ [34,'German chamomile','Matricaria recutita'],
+ [35,'Roman chamomile','Chamaemelum nobile'],
+ [36,'Gulab / Rose','Rosa damascena'],
+ [37,'Khus / Vetiver','Chrysopogon zizanioides'],
+ [38,'White sandalwood','Santalum album'],
+ [39,'Lavender','Lavandula angustifolia'],
+ [40,'Sweet marjoram','Origanum majorana'],
+ [41,'Lemongrass','Cymbopogon citratus'],
+ [42,'Tulsi / Holy basil','Ocimum tenuiflorum'],
+ [43,'Rose geranium','Pelargonium graveolens'],
+ [44,'Patchouli','Pogostemon cablin'],
+ [45,'Dhaniya / Coriander','Coriandrum sativum'],
+ [46,'Saunf / Fennel','Foeniculum vulgare'],
+ [47,'Rosemary','Salvia rosmarinus'],
+ [48,'Peppermint','Mentha × piperita'],
+ [49,'Eucalyptus','Eucalyptus globulus'],
+ [50,'Arnica','Arnica montana']];
+document.getElementById('herbsGrid').innerHTML=herbs.map(h=>`<div class="herb"><span class="herb-num">${String(h[0]).padStart(2,'0')}</span><span class="herb-name">${h[1]}</span><span class="herb-latin">${h[2]}</span></div>`).join('');
+
+const galImgs=[
+  {src:'img-ayurveda-1.png',  alt:'Ayurvedic malish — ancient temple ritual'},
+  {src:'img-ayurveda-2.png',  alt:'Ayurvedic massage in temple light'},
+  {src:'img-gym-therapy.png', alt:'Deep tissue therapy in the gym'},
+  {src:'img-wrestling.png',   alt:'Intense wrestling recovery massage'},
+  {src:'img-raptors.png',     alt:'Working with Raptors athletes'},
+  {src:'img-coaching.png',    alt:'Team coaching and athlete care'},
+  {src:'img-cupping-1.jpg',   alt:'Cupping therapy — glass cups on the back'},
+  {src:'img-cupping-2.jpg',   alt:'Cupping therapy marks — deep detox result'},
+  {src:'img-ghee.jpg',        alt:'Pure desi cow ghee — ancient pahlwan malish'}
+];
+document.getElementById('gal').innerHTML=galImgs.map((g,i)=>`<figure class="ph" data-slot="gallery-${i+1}" style="border:0"><img src="${g.src}" alt="${g.alt}" loading="lazy"></figure>`).join('');
+
+const galEl=document.getElementById('gal');
+const step=d=>galEl.scrollBy({left:d*galEl.clientWidth*0.8,behavior:'smooth'});
+document.getElementById('gPrev').onclick=()=>step(-1);
+document.getElementById('gNext').onclick=()=>step(1);
+galEl.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+// mobile menu
+const menu=document.getElementById('menu'),nav=document.getElementById('nav');
+menu.onclick=()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o)};
+nav.addEventListener('click',e=>{if(e.target.tagName==='A'){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}});
+
+// active nav + reveal
+const links=[...nav.querySelectorAll('a')];
+const navObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section[id]').forEach(s=>navObs.observe(s));
+const rvObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rvObs.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>rvObs.observe(el));
+
+// progress rail
+const fill=document.getElementById('railFill');
+const onScroll=()=>{const h=document.documentElement;const p=h.scrollTop/(h.scrollHeight-h.clientHeight||1);fill.style.height=(p*100)+'%'};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+// ---- BOOKING SYSTEM ----
+// Bookings are stored in localStorage as {date: "YYYY-MM-DD", time: "HH:MM", id: uuid}
+// When user picks a date, taken slots for that date are shown so they don't clash.
+const LS_KEY='dp_bookings';
+const getBookings=()=>{try{return JSON.parse(localStorage.getItem(LS_KEY)||'[]')}catch{return[]}};
+const saveBookings=b=>{try{localStorage.setItem(LS_KEY,JSON.stringify(b))}catch{}};
+
+const dateInput=document.getElementById('bf-date');
+const timeInput=document.getElementById('bf-time');
+const slotsEl=document.getElementById('bookedSlots');
+
+// Set min date to today
+const today=new Date();
+const pad=n=>String(n).padStart(2,'0');
+dateInput.min=`${today.getFullYear()}-${pad(today.getMonth()+1)}-${pad(today.getDate())}`;
+
+function showTakenSlots(date){
+  if(!date){slotsEl.textContent='';return}
+  const taken=getBookings().filter(b=>b.date===date).map(b=>b.time);
+  if(!taken.length){slotsEl.textContent='';return}
+  // Convert HH:MM to readable
+  const fmt=t=>{const[h,m]=t.split(':').map(Number);const ap=h>=12?'PM':'AM';return`${h%12||12}:${pad(m)} ${ap}`};
+  slotsEl.textContent='Taken: '+taken.map(fmt).join(', ')+' — please choose another time.';
+}
+
+dateInput.addEventListener('change',()=>showTakenSlots(dateInput.value));
+
+function isSlotTaken(date,time){
+  return getBookings().some(b=>b.date===date&&b.time===time);
+}
+
+function sendWhatsAppNotification(data){
+  // Build a WhatsApp message pre-fill link to notify the therapist
+  const msg=`🗓 NEW BOOKING REQUEST\nName: ${data.name}\nPhone: ${data.phone}\nDate: ${data.date}\nTime: ${data.time}\nService: ${data.service}\nAdd-on: ${data.addon||'None'}\nLocation: ${data.location}\nPayment: ${data.payment}\nNotes: ${data.notes||'—'}`;
+  const enc=encodeURIComponent(msg);
+  // Open WhatsApp to therapist number — opens in new tab, non-blocking
+  const a=document.createElement('a');
+  a.href=`https://wa.me/15716192214?text=${enc}`;
+  a.target='_blank';a.rel='noopener noreferrer';
+  a.style.display='none';
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(()=>a.remove(),2000);
+}
+
+document.getElementById('bookForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  const f=this;
+  const msg=document.getElementById('formMsg');
+  const name=f.name.value.trim();
+  const phone=f.phone.value.trim();
+  const date=f.date.value;
+  const time=f.time.value;
+  const service=f.service.value;
+  if(!name||!phone||!date||!time||!service){
+    msg.className='form-msg err';msg.textContent='Please fill in all required fields.';return;
+  }
+  if(isSlotTaken(date,time)){
+    msg.className='form-msg err';
+    msg.textContent='That time slot is already taken. Please choose a different time.';
+    showTakenSlots(date);return;
+  }
+  // Save booking locally
+  const bookings=getBookings();
+  bookings.push({date,time,id:Math.random().toString(36).slice(2),ts:Date.now()});
+  saveBookings(bookings);
+  showTakenSlots(date);
+  // Notify via WhatsApp
+  sendWhatsAppNotification({
+    name,phone,date,time,
+    service:f.service.value,
+    addon:f.addon.value,
+    location:f.loc.value,
+    payment:f.pay.value,
+    notes:f.notes.value.trim()
+  });
+  // Also submit to booking server
+  const payload={name,phone,date,time,
+    service:f.service.value,
+    addon:f.addon.value,
+    location:f.loc.value,
+    payment:f.pay.value,
+    notes:f.notes.value.trim()};
+  fetch('https://booking.phlwan.com/api/book',{
+    method:'POST',
+    headers:{'Content-Type':'application/json'},
+    body:JSON.stringify(payload)
+  }).catch(()=>{/* WhatsApp fallback already sent */});
+  msg.className='form-msg ok';
+  msg.textContent='Booking request sent! We will confirm via call or text at '+phone+' within a few hours. Thank you!';
+  f.reset();
+  slotsEl.textContent='';
+});
+
+// ember particles
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const cv=document.getElementById('embers'),cx=cv.getContext('2d');
+let W=0,H=0,P=[];
+const cols=['255,95,0','201,101,32','239,239,239','177,156,141'];
+const size=()=>{const r=devicePixelRatio||1;W=innerWidth;H=innerHeight;cv.width=W*r;cv.height=H*r;cx.setTransform(r,0,0,r,0,0);
+  const n=Math.round(Math.min(90,W*H/16000));P=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.6+.4,v:Math.random()*.35+.08,d:Math.random()*.4-.2,a:Math.random()*.6+.2,c:cols[Math.random()*cols.length|0],sq:Math.random()<.12}))};
+const draw=()=>{cx.clearRect(0,0,W,H);for(const p of P){
+  if(!reduce){p.y-=p.v;p.x+=p.d+Math.sin(p.y/60)*.15;if(p.y<-5){p.y=H+5;p.x=Math.random()*W}}
+  cx.fillStyle=`rgba(${p.c},${p.a})`;
+  if(p.sq)cx.fillRect(p.x,p.y,p.r*3,p.r*3);else{cx.beginPath();cx.arc(p.x,p.y,p.r,0,6.283);cx.fill()}}
+  if(!reduce)requestAnimationFrame(draw)};
+addEventListener('resize',()=>{size();if(reduce)draw()});
+size();draw();
+
+// ---- SCROLL FIGHT SYSTEM ----
+(function(){
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  const arena=document.getElementById('fight-arena');
+  const fL=document.getElementById('f-left');
+  const fR=document.getElementById('f-right');
+  const spark=document.getElementById('clash-spark');
+  const callbar=document.getElementById('callbar');
+  const cL=document.getElementById('canvas-left');
+  const cR=document.getElementById('canvas-right');
+  if(!fL||!fR||!cL||!cR)return;
+
+  // Load image, strip white bg on canvas, split into left/right halves
+  const img=new Image();
+  img.crossOrigin='anonymous';
+  img.src='img-kabaddi.png';
+  img.onerror=function(){
+    // Fallback: use <img> tags directly if canvas fails
+    cL.style.display='none'; cR.style.display='none';
+    const il=document.createElement('img');
+    il.src='img-kabaddi.png'; il.style.cssText='width:200%;max-width:none;position:absolute;bottom:0;left:0;object-fit:contain;object-position:left bottom;';
+    fL.appendChild(il);
+    const ir=document.createElement('img');
+    ir.src='img-kabaddi.png'; ir.style.cssText='width:200%;max-width:none;position:absolute;bottom:0;right:0;object-fit:contain;object-position:right bottom;transform:scaleX(-1);';
+    fR.appendChild(ir);
+    startFight();
+  };
+  img.onload=function(){
+    const iW=img.naturalWidth, iH=img.naturalHeight;
+    // Temp canvas: full image, remove white pixels
+    const tmp=document.createElement('canvas');
+    tmp.width=iW; tmp.height=iH;
+    const tx=tmp.getContext('2d');
+    try{
+      tx.drawImage(img,0,0);
+      const id=tx.getImageData(0,0,iW,iH), d=id.data;
+      for(let i=0;i<d.length;i+=4){
+        const r=d[i],g=d[i+1],b=d[i+2];
+        // Only remove near-white — keep all skin/dark tones
+        if(r>230&&g>230&&b>230){
+          const brightness=(r+g+b)/3;
+          d[i+3]=brightness>245?0:Math.round(255*((255-brightness)/25));
+        }
+      }
+      tx.putImageData(id,0,0);
+    }catch(e){
+      // CORS/security error — draw image as-is
+      tx.drawImage(img,0,0);
+    }
+
+    const half=Math.floor(iW/2);
+
+    // Left canvas: left half of stripped image (orange fighter)
+    cL.width=half; cL.height=iH;
+    cL.style.width='100%'; cL.style.height='auto';
+    cL.getContext('2d').drawImage(tmp,0,0,half,iH,0,0,half,iH);
+
+    // Right canvas: right half, flipped horizontally so he faces LEFT
+    cR.width=half; cR.height=iH;
+    cR.style.width='100%'; cR.style.height='auto';
+    const rx=cR.getContext('2d');
+    rx.save(); rx.scale(-1,1);
+    rx.drawImage(tmp,half,0,half,iH,-half,0,half,iH);
+    rx.restore();
+
+    startFight();
+  };
+
+  function startFight(){
+    let ticking=false;
+    function cbH(){return window.innerWidth<=1180?(callbar?callbar.offsetHeight:0):0;}
+
+    function update(){
+      ticking=false;
+      const docH=document.documentElement.scrollHeight-window.innerHeight;
+      if(docH<=0)return;
+      const p=Math.min(1,Math.max(0,window.scrollY/docH));
+      const vw=window.innerWidth;
+      const fw=fL.offsetWidth||180;
+
+      // Fighters meet at center over first 60% of scroll, then stay
+      const ap=Math.min(1,p/0.6);
+      const e=1-Math.pow(1-ap,3); // ease-out cubic
+
+      // Left: from -fw (off screen left) to (vw/2 - fw)
+      const lx=-fw+(vw/2-fw+fw)*e;         // = -fw + (vw/2)*e
+      // Right: from vw (off screen right) to vw/2  (right:0 based, so offset from right)
+      const rx_off=vw-(vw/2*e);            // how far from right edge
+
+      // Clash bounce
+      const crashed=ap>=0.99;
+      const bv=crashed?Math.sin((p-0.6)*140)*2.5*(1-Math.min(1,(p-0.6)*6)):0;
+
+      arena.style.bottom=cbH()+'px';
+      fL.style.transform=`translateX(${lx+bv}px)`;
+      fR.style.transform=`translateX(${rx_off-bv}px)`;
+      spark.classList.toggle('on',crashed);
+    }
+
+    window.addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(update);ticking=true;}},{passive:true});
+    window.addEventListener('resize',update,{passive:true});
+    update();
+  }
+})();
+}
+</script>
+</body>
+</html>
